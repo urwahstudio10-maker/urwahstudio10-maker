@@ -13,9 +13,17 @@ I turn messy operational data into dashboards, automated reports and clear recom
 
 | Project | What it answers | Skills |
 |---|---|---|
-| [📡 Telecom Customer Churn Analysis](https://github.com/urwahstudio10-maker/telecom-customer-churn-analysis) | Why subscribers churn, plus a ranked retention call list from a churn-risk model | Python, pandas, scikit-learn |
-| [🛒 Retail Sales Analysis with SQL](https://github.com/urwahstudio10-maker/retail-sales-sql-analysis) | Revenue trends, store ranking, Pareto and RFM segmentation for a multi-store retailer | SQL (CTEs, window functions), star schema |
-| [🛍️ E-commerce Funnel, Cohort & A/B Test](https://github.com/urwahstudio10-maker/ecommerce-funnel-cohort-analysis) | Where shoppers drop off, whether a new checkout works, and whether customers come back | Python, SciPy, hypothesis testing |
+| [📡 Telecom Customer Churn Analysis](https://github.com/urwahstudio10-maker/telecom-customer-churn-analysis) | Why subscribers churn, plus a ranked retention call list from a churn-risk model | Python, scikit-learn, **Power BI** |
+| [🛒 Retail Sales Analysis with SQL](https://github.com/urwahstudio10-maker/retail-sales-sql-analysis) | Revenue trends, store ranking, Pareto and RFM segmentation for a multi-store retailer | SQL (CTEs, window functions), **Power BI** |
+| [🛍️ E-commerce Funnel, Cohort & A/B Test](https://github.com/urwahstudio10-maker/ecommerce-funnel-cohort-analysis) | Where shoppers drop off, whether a new checkout works, and whether customers come back | Python, SciPy, **Power BI** |
+
+Every project includes an interactive **Power BI dashboard** (`.pbix` + DAX) on top of the Python/SQL analysis.
+
+### Power BI dashboards
+
+| Telecom churn | Retail sales | E-commerce funnel |
+|---|---|---|
+| ![](https://raw.githubusercontent.com/urwahstudio10-maker/telecom-customer-churn-analysis/main/powerbi/telecom_dashboard.png) | ![](https://raw.githubusercontent.com/urwahstudio10-maker/retail-sales-sql-analysis/main/powerbi/retail_dashboard.png) | ![](https://raw.githubusercontent.com/urwahstudio10-maker/ecommerce-funnel-cohort-analysis/main/powerbi/ecommerce_dashboard.png) |
 
 ## 🛠️ Toolkit
 
